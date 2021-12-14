@@ -330,3 +330,14 @@ sudo python3 ./make_sdimage_p3.py \
 ## Flash to SD-Card
 
 Ubuntu application -> Disks -> Choose Volume -> ... (Options button) -> Restore Disk Image... -> Select Image -> Start Restoring...
+
+## Connect your Board
+
+* Set all DIP-Switches on SW10 to "ON"
+* Connect a Mini USB-Cable with J4 (UART) for Serial Communication
+* Connect a Ethernet Cable
+* Connect a Mini USB-Cable with J13 (USB-Blaster II)
+* Insert your SD-Card
+* Open a Terminal Program of your choice with the following configuration 
+(Serial ,/dev/ttyUSB0 (may be another Port on your PC), 115200 Baud, 8 Data Bits, 1 Stop Bit, no parity, no flow control)
+* Connect your 5VDC Power Supply and the Terminal should show the Boot process until it reaches the Welcome Banner and Login
