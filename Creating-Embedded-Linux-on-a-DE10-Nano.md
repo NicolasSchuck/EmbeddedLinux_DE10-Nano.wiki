@@ -155,8 +155,8 @@ Default values
 | Item  | Value | Subvalues |
 | ------------- | ------------- | ------------- |
 | Root FS skeleton | default target skeleton | |
-| System hostname | de1-soc | |
-| System banner | Embedded Linux SoC - DE1-SoC | |
+| System hostname | DE10-Nano | |
+| System banner | Embedded Linux SoC - DE10-Nano | |
 | Password encoding | md5 | |
 | Init system | BusyBox | |
 | /dev management | Dynamic using devtmpfs only | |
@@ -199,7 +199,7 @@ Default values
 | Kernel compression format | gzip compression |
 | Build a Device Tree Blob (DTB) | YES [*] |
 | In-tree device Tree Source file names | -NONE- |
-| Out-of-tree Device Tree Source file paths | ./DE1_SoC.dts |
+| Out-of-tree Device Tree Source file paths | ./soc_system.dts |
 | Install kernel image to /boot in target | NO [] |
 | Needs host OpenSSL | NO [] |
 | Needs host libelf | NO [] |
