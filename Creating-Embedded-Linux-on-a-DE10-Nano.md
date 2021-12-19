@@ -53,6 +53,10 @@ Open your Terminal and type
 
 ```
 cd <u-boot-socfpga>
+make mrproper
+make socfpga_cyclone5_config
+make
+cd ..
 nano boot.script
 ```
 
