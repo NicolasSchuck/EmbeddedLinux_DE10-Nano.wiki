@@ -316,6 +316,7 @@ Extract rootfs
 mkdir rootfs
 cd rootfs
 sudo tar -xvf ../rootfs.tar
+cd ..
 ```
 
 Create Image
@@ -364,3 +365,5 @@ The HPS LED "USERLED" should blink twice.
 # Testing FPGA access
 
 To access the FPGA side of your Board follow this [guide](https://github.com/NicolasSchuck/EmbeddedLinux_De1-SOC/wiki/Accessing-IO-via-lightweight-HPS-to-FPGA-bridge)
+
+Changes are done to the DE10_NANO_SoC_GHRD.v file 
