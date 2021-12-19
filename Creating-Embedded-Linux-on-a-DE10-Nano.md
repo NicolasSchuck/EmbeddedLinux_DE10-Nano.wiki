@@ -52,7 +52,9 @@ make
 Open your Terminal and type
 
 ```
+git clone https://github.com/altera-opensource/u-boot-socfpga.git
 cd <u-boot-socfpga>
+git checkout ACDS18.1_REL_GSRD_PR
 make mrproper
 make socfpga_cyclone5_config
 make
