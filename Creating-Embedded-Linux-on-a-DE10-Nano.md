@@ -347,7 +347,7 @@ Ubuntu application -> Disks -> Choose Volume -> ... (Options button) -> Restore 
 
 # Testing HPS Peripheral
 
-* compile the [eclipse project](https://github.com/NicolasSchuck/EmbeddedLinux_DE10-Nano/tree/main/software/hps_led_de10_nano) or get the [released binary]()
+* compile the [eclipse project](https://github.com/NicolasSchuck/EmbeddedLinux_DE10-Nano/tree/main/software/hps_led_de10_nano) or get the [released binary](https://github.com/NicolasSchuck/EmbeddedLinux_DE10-Nano/releases/tag/V0.0.2)
 * copy binary to the rootfs `scp fileToCopy socfpga@IP_ADDRESS:/home/socfpga/`
 * login as root with your root password
 * type:
@@ -360,3 +360,7 @@ ls
 ```
 
 The HPS LED "USERLED" should blink twice.
+
+# Testing FPGA access
+
+To access the FPGA side of your Board follow this [guide](https://github.com/NicolasSchuck/EmbeddedLinux_De1-SOC/wiki/Accessing-IO-via-lightweight-HPS-to-FPGA-bridge)
