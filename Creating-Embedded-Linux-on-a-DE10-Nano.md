@@ -33,7 +33,7 @@ Open `Tools->Plattform Designer` and load the "soc_system.qsys" file. Click now 
 Open a Terminal and type
 
 ```
-cd ~intelFPGA/18.1/embedded/
+cd ~/intelFPGA/18.1/embedded/
 ./embedded_command_shell.sh
 bsp-editor
 ```
