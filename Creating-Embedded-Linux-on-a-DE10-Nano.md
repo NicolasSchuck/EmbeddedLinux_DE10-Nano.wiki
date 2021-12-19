@@ -241,8 +241,11 @@ Default values
 | Item  | Value |
 | ------------- | ------------- |
 | ext2/3/4 root filesystem | YES [*] |
-| ext2/3/4 variant | ext4 |
+| ext2/3/4 variant | ext3 |
 | exact size | 120M |
+| exact number of inodes (leave at 0 for auto calculation) | 0 |
+| reserved blocks percentage | 0 |
+| additional mke2fs options | -NONE- |
 | Compression method | no compression |
 | tar the root filesystem | YES [*] |
 
@@ -321,7 +324,7 @@ Create Image
 sudo python3 ./make_sdimage_p3.py \
 -f \
 -P preloader-mkpimage.bin,num=3,format=raw,size=1M,type=A2 \
--P rootfs/*,num=2,format=ext4,size=254M \
+-P rootfs/*,num=2,format=ext3,size=254M \
 -P zImage,u-boot.img,u-boot.scr,soc_system.rbf,soc_system.dtb,num=1,format=vfat,size=256M \
 -s 512M \
 -n de10-nano_soc-sd-card.img
@@ -341,3 +344,19 @@ Ubuntu application -> Disks -> Choose Volume -> ... (Options button) -> Restore 
 * Open a Terminal Program of your choice with the following configuration 
 (Serial ,/dev/ttyUSB0 (may be another Port on your PC), 115200 Baud, 8 Data Bits, 1 Stop Bit, no parity, no flow control)
 * Connect your 5VDC Power Supply and the Terminal should show the Boot process until it reaches the Welcome Banner and Login
+
+# Testing HPS Peripheral
+
+* compile the [eclipse project](https://github.com/NicolasSchuck/EmbeddedLinux_DE10-Nano/tree/main/software/hps_led_de10_nano) or get the [released binary]()
+* copy binary to the rootfs `scp fileToCopy socfpga@IP_ADDRESS:/home/socfpga/`
+* login as root with your root password
+* type:
+
+```
+cd ..
+cp home/socfpga/<binaryName> .
+ls
+./<binaryName>
+```
+
+The HPS LED "USERLED" should blink twice.
